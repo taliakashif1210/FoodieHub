@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+        <link rel="stylesheet" href="../css/reservationForms.css"> 
+    </head>
+    <body>
+
+        <!-- Navbar -->
+        <div id="navbar"></div>
+        <section id="reservation" class="reservation-section">
+            <h2 class="reservation-title">Book Your Table</h2>
+            <p class="reservation-subtitle">Reserve your spot now and enjoy an unforgettable dining experience.</p>
+
+            <form id="reservationForm" class="reservation-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <input type="time" id="time" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="guests" placeholder="Number of Guests" min="1" max="20" required>
+                </div>
+                <button type="submit" class="reserve-btn">Reserve Now</button>
+            </form>
+        </section>
+    </body>
+
+    <script src="../js/loadComponents.js"></script>
+    <script src="../js/menuToggle.js"></script>
+    <script src="../js/reservationForm.js"></script>
+    <script src="../js/loadChatbot.js"></script>
+</html>

@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf2;
+    min-height: auto;
+}
+
+.testimonials-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #fffaf5;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin: 80px 0 40px 0;
+  color: #333;
+}
+
+.testimonial-slider {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.testimonial {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: all 0.6s ease;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.testimonial.active {
+  opacity: 1;
+  transform: translateX(0);
+  position: relative;
+}
+
+.testimonial p {
+  font-size: 1.2rem;
+  color: #444;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.testimonial h4 {
+  color: #788e4d;
+  font-weight: 600;
+}
+
+.dots {
+  margin-top: 30px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #788e4d;
+}

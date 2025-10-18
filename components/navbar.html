@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+    </head>
+    <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+
+        body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #fffaf2;
+        }
+
+        .navbar {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: #788e4d;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+        }
+
+        .container {
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 8px;
+        }
+
+        .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px; 
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        }
+
+        .logo-img {
+        width: 36px; 
+        height: auto;
+        object-fit: cover;
+        }
+
+
+        .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+        }
+
+        .nav-links a {
+        text-decoration: none;
+        font-weight: 500;
+        color: #fff; 
+        transition: all 0.3s ease;
+        position: relative;
+        }
+
+        .nav-links a::after {
+        content: '';
+        position: absolute;
+        width: 0%;
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background-color: #fff; 
+        transition: width 0.3s ease;
+        }
+
+
+        .nav-links a:hover::after {
+        width: 100%;
+        }
+
+        .cta-btn {
+        background-color: #56653a; 
+        color: #fff;               
+        padding: 12px 24px;
+        border-radius: 25px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        border: none;
+        }
+
+        .cta-btn:hover {
+        opacity: 0.9;
+        }
+
+        /* Mobile Menu */
+        .menu-icon {
+        display: none;
+        font-size: 2rem;
+        cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                align-items: center; 
+                justify-content: center; 
+                background-color: #fff; 
+                position: absolute;
+                top: 70px;
+                right: 0;
+                width: 220px;
+                padding: 20px 0;
+                text-align: center;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                border-radius: 10px; 
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                color: #3B2F2F; 
+            }
+
+            .nav-links a::after {
+                background-color: #738A48; 
+            }
+
+            .nav-links a:hover {
+                color: #738A48;
+            }
+
+            .menu-icon {
+                display: block;
+                color: #fff;
+            }
+
+            .cta-btn {
+                display: none;
+            }
+        }
+    </style>
+    <body>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#hero" class="logo">
+                    <img src="../assets/logo.jpg" alt="SpiceHub Logo" class="logo-img">
+                    FoodieHub
+                </a>
+                <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/menu.html">Menu</a></li>
+                <li><a href="../pages/reviews.html">Reviews</a></li>
+                <li><a href="../pages/reservationForm.html">Reservations</a></li>
+                </ul>
+                <a href="#reservation" class="cta-btn">Login</a>
+                <div class="menu-icon" id="menuToggle">&#9776;</div>
+            </div>
+        </nav>
+    </body>
+    <script src="../js/menuToggle.js"></script>
+</html>

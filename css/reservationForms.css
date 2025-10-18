@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf2;
+    min-height: auto;
+}
+
+.reservation-section {
+  background-color: #fffaf2;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.reservation-title {
+  font-size: 2.5rem;
+  color: #2f3e1c;
+  margin: 50px 0 20px 0;
+}
+
+.reservation-subtitle {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.reservation-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.reservation-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  color: #666;
+}
+
+.reservation-form input:focus {
+  border-color: #788e4d;
+}
+
+.reserve-btn {
+  width: 100%;
+  background-color: #788e4d;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.reserve-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
